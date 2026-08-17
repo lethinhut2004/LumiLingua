@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LumiLingua · Học ngoại ngữ</title>
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         DECORATION
+    ========================== -->
+
+    <div class="flower flower-1">🌸</div>
+    <div class="flower flower-2">🌸</div>
+    <div class="flower flower-3">✿</div>
+    <div class="star star-1">✦</div>
+    <div class="star star-2">✧</div>
+
+
+    <!-- =========================
+         SIDEBAR
+    ========================== -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <div class="logo-icon">
+                🌸
+            </div>
+
+            <div>
+                <h1>LumiLingua</h1>
+                <p>Language Garden</p>
+            </div>
+
+        </div>
+
+
+        <nav>
+
+            <a href="#" class="nav-item active">
+                <span>🏠</span>
+                <span>Trang chủ</span>
+            </a>
+
+            <a href="#chinese" class="nav-item">
+                <span>🇨🇳</span>
+                <span>Tiếng Trung</span>
+            </a>
+
+            <a href="#english" class="nav-item">
+                <span>🇬🇧</span>
+                <span>Tiếng Anh</span>
+            </a>
+
+            <a href="#toeic" class="nav-item">
+                <span>🎯</span>
+                <span>TOEIC</span>
+            </a>
+
+            <a href="#progress" class="nav-item">
+                <span>📊</span>
+                <span>Tiến độ</span>
+            </a>
+
+            <a href="#achievement" class="nav-item">
+                <span>🏆</span>
+                <span>Thành tích</span>
+            </a>
+
+        </nav>
+
+
+        <div class="sidebar-bottom">
+
+            <div class="plant">
+                🌱
+            </div>
+
+            <strong>
+                Keep learning!
+            </strong>
+
+            <p>
+                Mỗi ngày một chút
+            </p>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- =========================
+         MAIN
+    ========================== -->
+
+    <main class="main">
+
+
+        <!-- =========================
+             HEADER
+        ========================== -->
+
+        <header class="header">
+
+            <div class="welcome">
+
+                <h2>
+                    Xin chào, Nhựt! 🌸
+                </h2>
+
+                <p>
+                    Hôm nay bạn muốn học gì?
+                </p>
+
+            </div>
+
+
+            <div class="header-right">
+
+                <div class="header-stat">
+                    🔥
+                    <strong id="streak">7</strong>
+                    <small>ngày</small>
+                </div>
+
+
+                <div class="header-stat">
+                    ⭐
+                    <strong id="xp">1240</strong>
+                    <small>XP</small>
+                </div>
+
+
+                <div class="avatar">
+                    N
+                </div>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- =========================
+             HERO
+        ========================== -->
+
+        <section class="hero">
+
+            <div class="hero-text">
+
+                <span class="hero-tag">
+                    ✨ YOUR LANGUAGE JOURNEY
+                </span>
+
+                <h1>
+                    Học ngoại ngữ
+                    <br>
+                    <span>theo cách của riêng bạn.</span>
+                </h1>
+
+                <p>
+                    Mỗi ngày một chút,
+                    mỗi ngày tiến bộ một chút.
+                    Hãy cùng LumiLingua xây dựng
+                    hành trình ngôn ngữ của bạn.
+                </p>
+
+
+                <button
+                    class="main-button"
+                    onclick="continueLearning()">
+
+                    Bắt đầu học
+
+                    <span>→</span>
+
+                </button>
+
+            </div>
+
+
+            <!-- ANIME CHARACTER -->
+
+            <div class="anime-area">
+
+                <div class="sparkle sparkle-a">
+                    ✦
+                </div>
+
+                <div class="sparkle sparkle-b">
+                    ✧
+                </div>
+
+                <div class="sparkle sparkle-c">
+                    ♡
+                </div>
+
+
+                <div class="anime-character">
+
+                    <div class="hair">
+
+                        <div class="hair-bow">
+                            🌸
+                        </div>
+
+                    </div>
+
+                    <div class="face">
+
+                        <div class="eye eye-left">
+                            ✦
+                        </div>
+
+                        <div class="eye eye-right">
+                            ✦
+                        </div>
+
+                        <div class="blush blush-left"></div>
+                        <div class="blush blush-right"></div>
+
+                        <div class="mouth">
+                            ◡
+                        </div>
+
+                    </div>
+
+
+                    <div class="body">
+
+                        <div class="collar">
+                            ♡
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================
+             TODAY
+        ========================== -->
+
+        <section class="section">
+
+            <div class="section-title">
+
+                <div>
+
+                    <h2>
+                        Học hôm nay ✨
+                    </h2>
+
+                    <p>
+                        Chọn một nội dung để tiếp tục
+                    </p>
+
+                </div>
+
+                <button class="see-all">
+                    Xem tất cả →
+                </button>
+
+            </div>
+
+
+            <div class="today-grid">
+
+
+                <!-- HSK -->
+
+                <div class="today-card pink">
+
+                    <div class="today-icon">
+                        🇨🇳
+                    </div>
+
+                    <div class="today-content">
+
+                        <span>
+                            TIẾNG TRUNG
+                        </span>
+
+                        <h3>
+                            HSK 5 · Từ vựng
+                        </h3>
+
+                        <p>
+                            10 câu hỏi
+                        </p>
+
+                    </div>
+
+                    <button
+                        onclick="openHSK()"
+                        class="round-button">
+
+                        →
+
+                    </button>
+
+                </div>
+
+
+
+                <!-- ENGLISH -->
+
+                <div class="today-card blue">
+
+                    <div class="today-icon">
+                        🇬🇧
+                    </div>
+
+                    <div class="today-content">
+
+                        <span>
+                            TIẾNG ANH
+                        </span>
+
+                        <h3>
+                            Daily English
+                        </h3>
+
+                        <p>
+                            15 từ mới
+                        </p>
+
+                    </div>
+
+                    <button
+                        onclick="openEnglish()"
+                        class="round-button">
+
+                        →
+
+                    </button>
+
+                </div>
+
+
+
+                <!-- TOEIC -->
+
+                <div class="today-card purple">
+
+                    <div class="today-icon">
+                        🎯
+                    </div>
+
+                    <div class="today-content">
+
+                        <span>
+                            TOEIC
+                        </span>
+
+                        <h3>
+                            Listening Practice
+                        </h3>
+
+                        <p>
+                            10 câu hỏi
+                        </p>
+
+                    </div>
+
+                    <button
+                        onclick="openTOEIC()"
+                        class="round-button">
+
+                        →
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================
+             LEARNING PATH
+        ========================== -->
+
+        <section
+            class="section"
+            id="progress">
+
+            <div class="section-title">
+
+                <div>
+
+                    <h2>
+                        Lộ trình học tập 📚
+                    </h2>
+
+                    <p>
+                        Theo dõi tiến độ của bạn
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="path-grid">
+
+
+                <!-- CHINESE -->
+
+                <article
+                    class="path-card"
+                    id="chinese">
+
+                    <div class="path-header">
+
+                        <div class="path-language">
+                            🇨🇳
+                        </div>
+
+                        <span class="path-status">
+                            Đang học
+                        </span>
+
+                    </div>
+
+
+                    <h3>
+                        Tiếng Trung
+                    </h3>
+
+                    <p>
+                        HSK 1 → HSK 6
+                    </p>
+
+
+                    <div class="level-list">
+
+                        <div class="level completed">
+                            <span>HSK 1</span>
+                            <b>✓</b>
+                        </div>
+
+                        <div class="level completed">
+                            <span>HSK 2</span>
+                            <b>✓</b>
+                        </div>
+
+                        <div class="level completed">
+                            <span>HSK 3</span>
+                            <b>✓</b>
+                        </div>
+
+                        <div class="level completed">
+                            <span>HSK 4</span>
+                            <b>✓</b>
+                        </div>
+
+                        <div class="level current">
+                            <span>HSK 5</span>
+                            <b>68%</b>
+                        </div>
+
+                        <div class="level locked">
+                            <span>HSK 6</span>
+                            <b>🔒</b>
+                        </div>
+
+                    </div>
+
+
+                    <div class="progress-info">
+
+                        <span>
+                            Tiến độ tổng
+                        </span>
+
+                        <strong>
+                            68%
+                        </strong>
+
+                    </div>
+
+                    <div class="progress-bar">
+                        <div
+                            class="progress-fill pink-fill"
+                            style="width:68%">
+                        </div>
+                    </div>
+
+
+                    <button
+                        class="path-button pink-button"
+                        onclick="openHSK()">
+
+                        Tiếp tục HSK 5 →
+
+                    </button>
+
+                </article>
+
+
+
+                <!-- ENGLISH -->
+
+                <article
+                    class="path-card"
+                    id="english">
+
+                    <div class="path-header">
+
+                        <div class="path-language">
+                            🇬🇧
+                        </div>
+
+                        <span class="path-status">
+                            Đang học
+                        </span>
+
+                    </div>
+
+
+                    <h3>
+                        Tiếng Anh
+                    </h3>
+
+                    <p>
+                        Beginner → Advanced
+                    </p>
+
+
+                    <div class="english-levels">
+
+                        <div>
+                            <span>A1</span>
+                            <b>✓</b>
+                        </div>
+
+                        <div>
+                            <span>A2</span>
+                            <b>✓</b>
+                        </div>
+
+                        <div class="active-level">
+                            <span>B1</span>
+                            <b>42%</b>
+                        </div>
+
+                        <div>
+                            <span>B2</span>
+                            <b>🔒</b>
+                        </div>
+
+                        <div>
+                            <span>C1</span>
+                            <b>🔒</b>
+                        </div>
+
+                        <div>
+                            <span>C2</span>
+                            <b>🔒</b>
+                        </div>
+
+                    </div>
+
+
+                    <div class="progress-info">
+
+                        <span>
+                            Tiến độ tổng
+                        </span>
+
+                        <strong>
+                            42%
+                        </strong>
+
+                    </div>
+
+                    <div class="progress-bar">
+                        <div
+                            class="progress-fill blue-fill"
+                            style="width:42%">
+                        </div>
+                    </div>
+
+
+                    <button
+                        class="path-button blue-button"
+                        onclick="openEnglish()">
+
+                        Tiếp tục English →
+
+                    </button>
+
+                </article>
+
+
+
+                <!-- TOEIC -->
+
+                <article
+                    class="path-card"
+                    id="toeic">
+
+                    <div class="path-header">
+
+                        <div class="path-language">
+                            🎯
+                        </div>
+
+                        <span class="path-status">
+                            Mục tiêu
+                        </span>
+
+                    </div>
+
+
+                    <h3>
+                        TOEIC
+                    </h3>
+
+                    <p>
+                        Mục tiêu 800+
+                    </p>
+
+
+                    <div class="toeic-score">
+
+                        <div class="score-number">
+                            680
+                        </div>
+
+                        <div class="score-target">
+                            / 800+
+                        </div>
+
+                    </div>
+
+
+                    <div class="toeic-line">
+
+                        <span>
+                            Vocabulary
+                        </span>
+
+                        <b>72%</b>
+
+                    </div>
+
+                    <div class="small-progress">
+                        <div style="width:72%"></div>
+                    </div>
+
+
+                    <div class="toeic-line">
+
+                        <span>
+                            Grammar
+                        </span>
+
+                        <b>55%</b>
+
+                    </div>
+
+                    <div class="small-progress">
+                        <div style="width:55%"></div>
+                    </div>
+
+
+                    <div class="toeic-line">
+
+                        <span>
+                            Listening
+                        </span>
+
+                        <b>38%</b>
+
+                    </div>
+
+                    <div class="small-progress">
+                        <div style="width:38%"></div>
+                    </div>
+
+
+                    <button
+                        class="path-button purple-button"
+                        onclick="openTOEIC()">
+
+                        Tiếp tục TOEIC →
+
+                    </button>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================
+             ACHIEVEMENTS
+        ========================== -->
+
+        <section
+            class="section"
+            id="achievement">
+
+            <div class="section-title">
+
+                <div>
+
+                    <h2>
+                        Thành tích của bạn 🏆
+                    </h2>
+
+                    <p>
+                        Những bước tiến nhỏ tạo nên kết quả lớn
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="achievement-grid">
+
+                <div class="achievement-card">
+
+                    <div>
+                        🔥
+                    </div>
+
+                    <strong>
+                        7 ngày
+                    </strong>
+
+                    <span>
+                        Streak hiện tại
+                    </span>
+
+                </div>
+
+
+                <div class="achievement-card">
+
+                    <div>
+                        ⭐
+                    </div>
+
+                    <strong>
+                        1,240 XP
+                    </strong>
+
+                    <span>
+                        Kinh nghiệm
+                    </span>
+
+                </div>
+
+
+                <div class="achievement-card">
+
+                    <div>
+                        📚
+                    </div>
+
+                    <strong>
+                        72 bài
+                    </strong>
+
+                    <span>
+                        Đã hoàn thành
+                    </span>
+
+                </div>
+
+
+                <div class="achievement-card">
+
+                    <div>
+                        🌸
+                    </div>
+
+                    <strong>
+                        Language Lover
+                    </strong>
+
+                    <span>
+                        Người yêu ngôn ngữ
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================
+             FOOTER
+        ========================== -->
+
+        <footer>
+
+            <strong>
+                🌸 LumiLingua
+            </strong>
+
+            <span>
+                Learn languages · Grow every day
+            </span>
+
+        </footer>
+
+    </main>
+
+
+
+    <script src="./dashboard.js"></script>
+
+</body>
+
+</html>
