@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đăng ký · LumiLingua</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body class="auth-page">
+  <div class="auth-decoration">🌸 ✨ 🌸</div>
+
+  <main class="auth-container">
+    <section class="auth-character">
+      <a class="auth-logo" href="index.html"><span>🌸</span><strong>LumiLingua</strong></a>
+      <div class="auth-scene">
+        <div class="auth-sun">☀️</div>
+        <div class="auth-cloud cloud-a">☁️</div>
+        <div class="auth-cloud cloud-b">☁️</div>
+        <div class="auth-speech"><strong>はじめまして!</strong><span>Rất vui được gặp bạn 🌷</span></div>
+        <div class="auth-anime">👧🏻📚</div>
+        <div class="auth-book">📖</div>
+        <div class="auth-flower">🌸</div>
+      </div>
+      <div class="auth-character-text">
+        <h2>Bắt đầu hành trình<br>học ngôn ngữ của bạn.</h2>
+        <p>Tên bạn đăng ký sẽ được dùng để chào đúng bạn trên Dashboard.</p>
+      </div>
+    </section>
+
+    <section class="auth-form-section">
+      <div class="auth-form-card">
+        <a class="auth-back" href="index.html">← Về Trang chủ</a>
+        <div class="auth-title">
+          <span class="auth-title-icon">🌸</span>
+          <h1>Tạo tài khoản mới</h1>
+          <p>Mỗi tài khoản có XP, streak và tiến độ riêng.</p>
+        </div>
+
+        <form id="registerForm" class="auth-form" novalidate>
+          <div class="form-group">
+            <label for="registerName">Tên hiển thị</label>
+            <input id="registerName" type="text" maxlength="30" placeholder="Ví dụ: Mai" autocomplete="name" required>
+          </div>
+
+          <div class="form-group">
+            <label for="registerEmail">Email</label>
+            <input id="registerEmail" type="email" placeholder="you@example.com" autocomplete="email" required>
+          </div>
+
+          <div class="form-group">
+            <label for="registerPassword">Mật khẩu</label>
+            <input id="registerPassword" type="password" minlength="6" placeholder="Ít nhất 6 ký tự" autocomplete="new-password" required>
+          </div>
+
+          <div class="form-group">
+            <label for="registerPassword2">Nhập lại mật khẩu</label>
+            <input id="registerPassword2" type="password" minlength="6" placeholder="Nhập lại mật khẩu" autocomplete="new-password" required>
+          </div>
+
+          <button class="auth-submit-btn" type="submit">Tạo tài khoản 🌷</button>
+          <p id="authMessage" class="auth-message" aria-live="polite"></p>
+        </form>
+
+        <div class="auth-divider">đã có tài khoản?</div>
+        <p class="auth-register-text"><a href="login.html">Đăng nhập</a></p>
+        <p class="auth-small-text">Đăng ký xong sẽ tự động vào Dashboard.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="./auth.js"></script>
+  <script>
+    LumiAuth.requireLoggedOut();
+
+    document.getElementById("registerForm").addEventListener("submit", (event) => {
+      event.preventDefault();
+
+      const msg = document.getElementById("authMessage");
+      const name = document.getElementById("registerName").value.trim();
+      const email = document.getElementById("registerEmail").value.trim();
+      const password = document.getElementById("registerPassword").value;
+      const password2 = document.getElementById("registerPassword2").value;
+
+      if (password !== password2) {
+        msg.textContent = "Mật khẩu nhập lại chưa khớp.";
+        msg.className = "auth-message auth-error";
+        return;
+      }
+
+      const result = LumiAuth.register(name, email, password);
+
+      if (!result.ok) {
+        msg.textContent = result.message;
+        msg.className = "auth-message auth-error";
+        return;
+      }
+
+      msg.textContent = `Tạo tài khoản thành công! Xin chào ${LumiAuth.getDisplayName(result.user)} 🌸`;
+      msg.className = "auth-message auth-success";
+      setTimeout(() => window.location.href = "dashboard.html", 350);
+    });
+  </script>
+</body>
+</html>

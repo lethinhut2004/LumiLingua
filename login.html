@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đăng nhập · LumiLingua</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body class="auth-page">
+  <div class="auth-decoration">🌸 ✨ 🌸</div>
+
+  <main class="auth-container">
+    <section class="auth-character">
+      <a class="auth-logo" href="index.html"><span>🌸</span><strong>LumiLingua</strong></a>
+      <div class="auth-scene">
+        <div class="auth-sun">☀️</div>
+        <div class="auth-cloud cloud-a">☁️</div>
+        <div class="auth-cloud cloud-b">☁️</div>
+        <div class="auth-speech"><strong>おかえり!</strong><span>Chào mừng bạn trở lại 🌷</span></div>
+        <div class="auth-anime">👧🏻📚</div>
+        <div class="auth-book">📖</div>
+        <div class="auth-flower">🌸</div>
+      </div>
+      <div class="auth-character-text">
+        <h2>Học mỗi ngày.<br>Tiến bộ mỗi ngày.</h2>
+        <p>Tiếng Trung · English · TOEIC<br>với một chút anime pastel dễ thương.</p>
+      </div>
+    </section>
+
+    <section class="auth-form-section">
+      <div class="auth-form-card">
+        <a class="auth-back" href="index.html">← Về Trang chủ</a>
+        <div class="auth-title">
+          <span class="auth-title-icon">🌷</span>
+          <h1>Chào mừng bạn trở lại</h1>
+          <p>Đăng nhập để tiếp tục hành trình học tập.</p>
+        </div>
+
+        <form id="loginForm" class="auth-form" novalidate>
+          <div class="form-group">
+            <label for="loginEmail">Email</label>
+            <input id="loginEmail" type="email" placeholder="you@example.com" autocomplete="email" required>
+          </div>
+
+          <div class="form-group">
+            <label for="loginPassword">Mật khẩu</label>
+            <input id="loginPassword" type="password" placeholder="••••••••" autocomplete="current-password" required>
+          </div>
+
+          <button class="auth-submit-btn" type="submit">Đăng nhập 🌸</button>
+          <p id="authMessage" class="auth-message" aria-live="polite"></p>
+        </form>
+
+        <div class="auth-divider">hoặc</div>
+        <p class="auth-register-text">Chưa có tài khoản? <a href="register.html">Đăng ký ngay</a></p>
+        <p class="auth-small-text">Tài khoản demo được lưu trên trình duyệt của bạn.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="./auth.js"></script>
+  <script>
+    LumiAuth.requireLoggedOut();
+
+    document.getElementById("loginForm").addEventListener("submit", (event) => {
+      event.preventDefault();
+
+      const msg = document.getElementById("authMessage");
+      const email = document.getElementById("loginEmail").value.trim();
+      const password = document.getElementById("loginPassword").value;
+
+      const result = LumiAuth.login(email, password);
+
+      if (!result.ok) {
+        msg.textContent = result.message;
+        msg.className = "auth-message auth-error";
+        return;
+      }
+
+      msg.textContent = `Xin chào ${LumiAuth.getDisplayName(result.user)}! Đang mở Dashboard...`;
+      msg.className = "auth-message auth-success";
+      setTimeout(() => window.location.href = "dashboard.html", 250);
+    });
+  </script>
+</body>
+</html>

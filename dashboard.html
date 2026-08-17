@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="LumiLingua - nền tảng học tiếng Trung, tiếng Anh và TOEIC phong cách anime.">
+  <title>LumiLingua · Học mỗi ngày</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+  <div class="page-shell">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-avatar">🌸</div>
+        <div>
+          <div class="brand-name">LumiLingua</div>
+          <div class="brand-sub">中文 · English</div>
+        </div>
+      </div>
+
+      <nav class="side-nav">
+        <button class="nav-item active" data-section="home">⌂ <span>Trang chủ</span></button>
+        <button class="nav-item" data-section="vocabulary">📚 <span>Từ vựng</span></button>
+        <button class="nav-item" data-section="grammar">📖 <span>Ngữ pháp</span></button>
+        <button class="nav-item" data-section="listening">🎧 <span>Luyện nghe</span></button>
+        <button class="nav-item" data-section="speaking">🎙️ <span>Luyện nói</span></button>
+        <button class="nav-item" data-section="reading">📘 <span>Đọc hiểu</span></button>
+        <button class="nav-item" data-section="writing">✏️ <span>Viết</span></button>
+        <button class="nav-item" data-section="tests">📝 <span>Bài kiểm tra</span></button>
+        <button class="nav-item" data-section="hsk">🇨🇳 <span>HSK 1–6</span></button>
+        <button class="nav-item" data-section="toeic">🇬🇧 <span>TOEIC</span></button>
+        <button class="nav-item" data-section="achievements">🏆 <span>Thành tích</span></button>
+        <button class="nav-item" data-section="settings">⚙️ <span>Cài đặt</span></button>
+      </nav>
+
+      <div class="sidebar-note">
+        <div class="mini-cat">🐱</div>
+        <p>Hôm nay bạn muốn học gì nào?</p>
+        <span>小小的进步，也是进步 ♡</span>
+      </div>
+    </aside>
+
+    <!-- MAIN -->
+    <main class="main-content">
+
+      <!-- TOPBAR -->
+      <header class="topbar">
+        <div class="mobile-brand">
+          <span>🌸</span> LumiLingua
+        </div>
+
+        <div class="search-box">
+          <span>⌕</span>
+          <input id="searchInput" type="search" placeholder="Tìm từ vựng, bài học, chủ đề...">
+        </div>
+
+        <div class="top-stats">
+          <div class="top-stat">
+            <span class="stat-icon">🔥</span>
+            <div><strong id="streakTop">0</strong><small>Ngày streak</small></div>
+          </div>
+          <div class="top-stat">
+            <span class="stat-icon">⭐</span>
+            <div><strong id="xpTop">0</strong><small>Điểm XP</small></div>
+          </div>
+          <button class="icon-button" id="bellButton" aria-label="Thông báo">🔔</button>
+          <button class="profile-button" id="profileButton">
+            <span class="profile-avatar">🌙</span>
+            <span class="profile-name" id="profileName">Bạn</span>
+            <span>⌄</span>
+          </button>
+          <button id="logoutButton" class="logout-btn">Đăng xuất 🚪</button>
+        </div>
+      </header>
+
+      <!-- HERO -->
+      <section class="hero-card">
+        <div class="hero-sparkles">✦ ✧ ✦</div>
+        <div class="hero-copy">
+          <div class="eyebrow">🌸 WELCOME TO LUMILINGUA</div>
+          <h1>Chào mừng trở lại, <span id="welcomeName">Bạn!</span> 🌷</h1>
+          <p>Học mỗi ngày · Tiến bộ mỗi ngày</p>
+          <div class="hero-actions">
+            <button class="primary-btn" data-section="hsk">🇨🇳 Học tiếng Trung</button>
+            <button class="secondary-btn" data-section="english">🇬🇧 Học tiếng Anh</button>
+          </div>
+        </div>
+        <div class="hero-character" aria-hidden="true">
+          <div class="sun">☀️</div>
+          <div class="anime-girl">👧🏻</div>
+          <div class="book">📚</div>
+          <div class="speech">加油！你一定可以的！<br><small>Cố lên! Bạn nhất định làm được!</small></div>
+        </div>
+      </section>
+
+      <!-- HOME VIEW -->
+      <div id="homeView" class="view">
+
+        <section class="section-block">
+          <div class="section-heading">
+            <div>
+              <span class="section-kicker">TODAY</span>
+              <h2>🌟 Học hôm nay</h2>
+            </div>
+            <button class="text-button" data-section="tests">Xem tất cả →</button>
+          </div>
+
+          <div class="learning-grid">
+            <article class="learning-card yellow">
+              <div class="card-icon">📕</div>
+              <span class="card-label">TỪ VỰNG</span>
+              <h3>20 từ mới</h3>
+              <p>10 / 20 từ</p>
+              <div class="progress"><span style="width:50%"></span></div>
+              <button class="card-btn" data-section="vocabulary">Học ngay</button>
+            </article>
+
+            <article class="learning-card green">
+              <div class="card-icon">📗</div>
+              <span class="card-label">NGỮ PHÁP</span>
+              <h3>Câu phủ định</h3>
+              <p>2 / 5 bài</p>
+              <div class="progress"><span style="width:40%"></span></div>
+              <button class="card-btn" data-section="grammar">Tiếp tục</button>
+            </article>
+
+            <article class="learning-card blue">
+              <div class="card-icon">🎧</div>
+              <span class="card-label">LUYỆN NGHE</span>
+              <h3>Hội thoại HSK</h3>
+              <p>3 / 10 bài</p>
+              <div class="progress"><span style="width:30%"></span></div>
+              <button class="card-btn" data-section="listening">Luyện nghe</button>
+            </article>
+
+            <article class="learning-card purple">
+              <div class="card-icon">📝</div>
+              <span class="card-label">BÀI KIỂM TRA</span>
+              <h3>TOEIC Mini Test</h3>
+              <p>Mini Test 1</p>
+              <div class="progress"><span style="width:55%"></span></div>
+              <button class="card-btn" data-section="tests">Làm bài</button>
+            </article>
+          </div>
+        </section>
+
+        <!-- PROGRESS -->
+        <section class="two-column">
+          <div class="section-block">
+            <div class="section-heading">
+              <div>
+                <span class="section-kicker">YOUR JOURNEY</span>
+                <h2>🗺️ Lộ trình học</h2>
+              </div>
+            </div>
+
+            <div class="path-list">
+              <div class="path-item">
+                <div class="path-badge china">中</div>
+                <div class="path-content">
+                  <div class="path-title"><strong>Tiếng Trung · HSK</strong><span>62%</span></div>
+                  <div class="path-progress"><span style="width:62%"></span></div>
+                  <small>Đang học HSK 5 · Mục tiêu HSK 6</small>
+                </div>
+              </div>
+
+              <div class="path-item">
+                <div class="path-badge uk">EN</div>
+                <div class="path-content">
+                  <div class="path-title"><strong>English</strong><span>40%</span></div>
+                  <div class="path-progress"><span style="width:40%"></span></div>
+                  <small>Từ vựng · Ngữ pháp · Nghe · Đọc · Nói · Viết</small>
+                </div>
+              </div>
+
+              <div class="path-item">
+                <div class="path-badge toeic">T</div>
+                <div class="path-content">
+                  <div class="path-title"><strong>TOEIC</strong><span>55%</span></div>
+                  <div class="path-progress"><span style="width:55%"></span></div>
+                  <small>Mục tiêu 800+</small>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <aside class="achievement-card">
+            <div class="section-heading compact">
+              <h2>🏆 Thành tích của bạn</h2>
+            </div>
+
+            <div class="achievement-row">
+              <div class="medal purple-medal">麻</div>
+              <div class="achievement-info">
+                <strong>HSK 5</strong>
+                <div class="mini-progress"><span style="width:62%"></span></div>
+              </div>
+              <b>62%</b>
+            </div>
+
+            <div class="achievement-row">
+              <div class="medal blue-medal">TOEIC</div>
+              <div class="achievement-info">
+                <strong>TOEIC</strong>
+                <div class="mini-progress"><span style="width:55%"></span></div>
+              </div>
+              <b>55%</b>
+            </div>
+
+            <div class="streak-panel">
+              <div class="streak-title">Ngày streak <strong id="streakSide">12 ngày</strong></div>
+              <div class="flames">
+                <span>🔥<small>8</small></span>
+                <span>🔥<small>9</small></span>
+                <span>🔥<small>10</small></span>
+                <span>🔥<small>11</small></span>
+                <span class="current">🔥<small>12</small></span>
+              </div>
+            </div>
+          </aside>
+        </section>
+
+        <!-- HIGHLIGHTS -->
+        <section class="section-block">
+          <div class="section-heading">
+            <div>
+              <span class="section-kicker">EXPLORE</span>
+              <h2>🌸 Chủ đề nổi bật</h2>
+            </div>
+            <button class="text-button" id="shuffleTopics">Đổi chủ đề ↻</button>
+          </div>
+
+          <div class="topic-grid" id="topicGrid">
+            <button class="topic-card city" data-topic="Cuộc sống hằng ngày">
+              <span>🏮</span><strong>Cuộc sống<br>hằng ngày</strong><small>32 bài học</small>
+            </button>
+            <button class="topic-card travel" data-topic="Du lịch">
+              <span>⛩️</span><strong>Du lịch</strong><small>28 bài học</small>
+            </button>
+            <button class="topic-card work" data-topic="Công việc">
+              <span>💼</span><strong>Công việc</strong><small>25 bài học</small>
+            </button>
+            <button class="topic-card love" data-topic="Cảm xúc">
+              <span>💗</span><strong>Cảm xúc</strong><small>18 bài học</small>
+            </button>
+          </div>
+        </section>
+
+        <!-- DAILY TIMER -->
+        <section class="focus-card">
+          <div>
+            <span class="section-kicker">DAILY FOCUS</span>
+            <h2>⏰ Học 15 phút mỗi ngày</h2>
+            <p>Kiến thức sẽ ở lại với bạn!</p>
+            <button class="primary-btn" id="timerButton">Bắt đầu</button>
+          </div>
+          <div class="timer-display" id="timerDisplay">15:00</div>
+          <div class="study-character">🧑🏻‍💻📖</div>
+        </section>
+
+      </div>
+
+      <!-- GENERIC CONTENT VIEW -->
+      <section id="contentView" class="view hidden">
+        <div class="content-page">
+          <button class="back-home" id="backHome">← Về trang chủ</button>
+          <div id="contentIcon" class="content-icon">📚</div>
+          <span id="contentKicker" class="section-kicker">LUMILINGUA</span>
+          <h1 id="contentTitle">Từ vựng</h1>
+          <p id="contentDescription">Học theo chủ đề và cấp độ.</p>
+
+          <div id="contentCards" class="content-cards"></div>
+        </div>
+      </section>
+
+      <footer>
+        <strong>🌸 LumiLingua</strong>
+        <span>Learn languages · Grow every day</span>
+      </footer>
+    </main>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <script src="./auth.js"></script>
+  <script src="./dashboard.js"></script>
+</body>
+</html>
